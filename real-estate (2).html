@@ -1,0 +1,348 @@
+<!DOCTYPE html><html>
+<head><title>Dream Homes Real Estate</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+/* HEADER */
+
+header{
+background:#111;
+color:white;
+padding:20px;
+font-size:26px;
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.menu-icon{
+font-size:28px;
+cursor:pointer;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+position:fixed;
+left:-250px;
+top:0;
+width:250px;
+height:100%;
+background:#222;
+color:white;
+padding-top:60px;
+transition:0.3s;
+z-index:10;
+}
+
+.sidebar a{
+display:block;
+padding:15px;
+color:white;
+text-decoration:none;
+}
+
+.sidebar a:hover{
+background:#444;
+}
+
+/* SECTION */
+
+.section{
+padding:40px 20px;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+/* PROPERTY CARD */
+
+.card{
+background:white;
+width:300px;
+border-radius:12px;
+box-shadow:0 5px 12px rgba(0,0,0,0.1);
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+margin:10px;
+}
+
+.price{
+color:#555;
+}
+
+.rating{
+color:#f5a623;
+font-size:18px;
+}
+
+.review{
+font-size:14px;
+color:#666;
+padding:10px 15px 20px;
+}
+
+/* TEXT */
+
+.text{
+max-width:750px;
+margin:25px auto;
+line-height:1.8;
+text-align:justify;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.service{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* CALCULATOR */
+
+.calculator{
+background:white;
+padding:25px;
+max-width:400px;
+margin:40px auto;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.calculator input{
+padding:10px;
+margin:10px;
+width:80%;
+}
+
+/* AI CHAT */
+
+.chat-button{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#007bff;
+color:white;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:26px;
+cursor:pointer;
+}
+
+.chat-box{
+display:none;
+position:fixed;
+bottom:100px;
+right:20px;
+background:white;
+width:300px;
+border-radius:10px;
+padding:15px;
+box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
+.chat-box input{
+width:100%;
+padding:10px;
+margin-top:10px;
+}
+
+</style></head><body onclick="closeMenu(event)"><header>
+<span class="menu-icon" onclick="openMenu()">☰</span>
+Dream Homes Real Estate
+</header><!-- SIDEBAR --><div class="sidebar" id="sidebar"><a href="#">Home</a>
+<a href="#">Luxury Homes</a>
+<a href="#">Modern Homes</a>
+<a href="#">Affordable Homes</a>
+<a href="#">Services</a>
+<a href="#">Calculator</a>
+<a href="#">Contact</a>
+
+</div><!-- SECTION 1 --><div class="section"><h2>Luxury Properties</h2><div class="cards"><div class="card">
+<img src="https://picsum.photos/600/400?1">
+<h3>Luxury Mansion</h3>
+<p class="price">$1,500,000</p>
+<p class="rating">⭐⭐⭐⭐⭐</p>
+<p class="review">Amazing luxury mansion with stunning architecture and beautiful surroundings.</p>
+</div><div class="card">
+<img src="https://picsum.photos/600/400?2">
+<h3>Beachfront Villa</h3>
+<p class="price">$2,000,000</p>
+<p class="rating">⭐⭐⭐⭐⭐</p>
+<p class="review">Oceanfront villa offering breathtaking views and premium comfort.</p>
+</div><div class="card">
+<img src="https://picsum.photos/600/400?3">
+<h3>Mountain Retreat</h3>
+<p class="price">$850,000</p>
+<p class="rating">⭐⭐⭐⭐</p>
+<p class="review">Peaceful retreat surrounded by nature and fresh mountain air.</p>
+</div></div><p class="text">Luxury homes represent the highest standard of residential living.
+They combine modern architecture with premium construction materials.
+Many luxury homes include spacious interiors and large outdoor areas.
+Homeowners enjoy private gardens, pools, and modern smart home systems.
+These homes are located in exclusive neighborhoods with beautiful views.
+Luxury real estate often maintains strong long-term market value.
+Buyers choose these homes for comfort and prestige.
+They provide privacy, elegance, and advanced living technology.
+Many luxury properties are designed by professional architects.
+These homes create a truly exceptional lifestyle experience.
+
+</p></div><!-- SECTION 2 --><div class="section"><h2>Modern Homes</h2><div class="cards"><div class="card">
+<img src="https://picsum.photos/600/400?4">
+<h3>Modern Family House</h3>
+<p class="price">$350,000</p>
+<p class="rating">⭐⭐⭐⭐</p>
+<p class="review">Stylish modern home with spacious living areas.</p>
+</div><div class="card">
+<img src="https://picsum.photos/600/400?5">
+<h3>Luxury Villa</h3>
+<p class="price">$950,000</p>
+<p class="rating">⭐⭐⭐⭐⭐</p>
+<p class="review">Elegant villa with modern architectural design.</p>
+</div><div class="card">
+<img src="https://picsum.photos/600/400?6">
+<h3>City Apartment</h3>
+<p class="price">$220,000</p>
+<p class="rating">⭐⭐⭐⭐</p>
+<p class="review">Perfect apartment located in the city center.</p>
+</div></div><p class="text">Modern homes focus on practical design and comfortable living.
+They include open floor plans and energy-efficient systems.
+Modern kitchens and bright living spaces improve daily life.
+These homes often include smart security and lighting systems.
+Families enjoy nearby parks, schools, and shopping centers.
+Modern housing communities are carefully planned.
+They provide both comfort and convenience for homeowners.
+Modern properties also maintain strong resale value.
+Buyers appreciate the balance between style and functionality.
+Modern homes remain one of the most popular housing options.
+
+</p></div><!-- SECTION 3 --><div class="section"><h2>Affordable Homes</h2><div class="cards"><div class="card">
+<img src="https://picsum.photos/600/400?7">
+<h3>Small Family Home</h3>
+<p class="price">$120,000</p>
+<p class="rating">⭐⭐⭐⭐</p>
+<p class="review">Comfortable home perfect for small families.</p>
+</div><div class="card">
+<img src="https://picsum.photos/600/400?8">
+<h3>Townhouse</h3>
+<p class="price">$180,000</p>
+<p class="rating">⭐⭐⭐⭐</p>
+<p class="review">Affordable and modern townhouse living.</p>
+</div><div class="card">
+<img src="https://picsum.photos/600/400?9">
+<h3>Starter Apartment</h3>
+<p class="price">$95,000</p>
+<p class="rating">⭐⭐⭐⭐</p>
+<p class="review">Great option for first-time home buyers.</p>
+</div></div><p class="text">Affordable homes help families achieve the dream of homeownership.
+These properties provide comfortable living spaces at lower prices.
+Affordable housing is often located near schools and transport.
+These homes are ideal for first-time buyers.
+Many include modern designs and efficient layouts.
+Affordable homes allow families to build financial stability.
+They also offer long-term property investment value.
+Communities benefit from accessible housing options.
+Buyers appreciate quality homes within a manageable budget.
+Affordable housing plays an important role in real estate markets.
+
+</p></div><!-- SERVICES --><h2>Our Services</h2><div class="services"><div class="service">Property Buying<br>Helping clients find the best homes.<br>Expert guidance throughout purchase.</div>
+<div class="service">Property Selling<br>Marketing homes effectively.<br>Fast secure transactions.</div>
+<div class="service">Investment Advice<br>Real estate investment planning.<br>Long-term strategies.</div>
+<div class="service">Home Valuation<br>Accurate property price evaluation.<br>Professional market analysis.</div>
+<div class="service">Legal Assistance<br>Documentation and contracts.<br>Secure property deals.</div>
+<div class="service">Mortgage Support<br>Helping buyers obtain loans.<br>Financial advice.</div>
+<div class="service">Property Management<br>Managing rental homes.<br>Tenant services.</div>
+<div class="service">Luxury Property Deals<br>Exclusive high-end homes.<br>Premium investments.</div>
+<div class="service">Commercial Property<br>Business offices and shops.<br>Prime locations.</div>
+<div class="service">Interior Consultation<br>Professional interior advice.<br>Improve property design.</div>
+<div class="service">Market Research<br>Real estate trend analysis.<br>Data insights.</div>
+<div class="service">Customer Support<br>24/7 assistance.<br>Reliable service.</div></div><!-- CALCULATOR --><div class="calculator"><h3>Mortgage Calculator</h3><input type="number" id="price" placeholder="House Price"><br><input type="number" id="years" placeholder="Loan Years"><br><button onclick="calculate()">Calculate</button>
+
+<p id="result"></p></div><!-- CHAT ASSISTANT --><div class="chat-button" onclick="toggleChat()">💬</div><div class="chat-box" id="chatBox"><b>Real Estate Assistant</b>
+
+<input type="text" id="chatInput" placeholder="Ask about homes..." onkeydown="chatAI(event)"><p id="chatAnswer"></p></div><script>
+
+function openMenu(){
+document.getElementById("sidebar").style.left="0"
+}
+
+function closeMenu(e){
+if(!e.target.closest(".sidebar") && !e.target.closest(".menu-icon")){
+document.getElementById("sidebar").style.left="-250px"
+}
+}
+
+function calculate(){
+
+let price=document.getElementById("price").value
+let years=document.getElementById("years").value
+
+let monthly=(price/(years*12)).toFixed(2)
+
+document.getElementById("result").innerText="Monthly Payment: $"+monthly
+
+}
+
+function toggleChat(){
+
+let box=document.getElementById("chatBox")
+
+box.style.display=box.style.display=="block"?"none":"block"
+
+}
+
+function chatAI(e){
+
+if(e.key==="Enter"){
+
+let q=document.getElementById("chatInput").value.toLowerCase()
+
+let ans="Please contact our real estate agent."
+
+if(q.includes("cheap"))
+ans="The cheapest property is Starter Apartment for $95,000."
+
+if(q.includes("luxury"))
+ans="Luxury homes range from $850,000 to $2,000,000."
+
+if(q.includes("average"))
+ans="Average property price is around $400,000."
+
+document.getElementById("chatAnswer").innerText=ans
+
+}
+
+}
+
+</script></body>
+</html>
